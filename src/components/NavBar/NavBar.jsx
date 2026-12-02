@@ -1,0 +1,22 @@
+function Navbar() {
+  return (
+    <nav className="navbar">
+        <div className="logo">SENAI</div>
+
+        <button className="menu-toggle" aria-label="Abrir menu">
+            <span className="bar"></span>
+            <span className="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="#">Ínicio</a></li>
+            <li><a href="#">Conteúdo</a></li>
+            <li><a href="#">Depoimentos</a></li>
+            <li><a href="#">Exemplos</a></li>
+            <li><a href="#">Tutorial</a></li>
+        </ul>
+    </nav>
+  );
+
+}
